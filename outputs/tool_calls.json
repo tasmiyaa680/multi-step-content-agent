@@ -1,0 +1,164 @@
+[
+  {
+    "timestamp": "2026-12-31T15:37:34.034775+00:00",
+    "stage": "planner",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_chars": 156
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:34.096640+00:00",
+    "stage": "planner",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash",
+      "prompt_chars": 156
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:40.860680+00:00",
+    "stage": "planner",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_chars": 156
+    },
+    "status": "ok",
+    "summary": "3482 chars"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:42.222220+00:00",
+    "stage": "researcher",
+    "tool": "ddgs_search",
+    "payload": {
+      "query": "ergonomic sleep and home comfort trends 2026"
+    },
+    "status": "fallback",
+    "summary": "No results found."
+  },
+  {
+    "timestamp": "2026-12-31T15:37:43.126433+00:00",
+    "stage": "researcher",
+    "tool": "ddgs_search",
+    "payload": {
+      "query": "Wakefit ergonomic sleep and home comfort customer pain points"
+    },
+    "status": "fallback",
+    "summary": "No results found."
+  },
+  {
+    "timestamp": "2026-12-31T15:37:43.971177+00:00",
+    "stage": "researcher",
+    "tool": "ddgs_search",
+    "payload": {
+      "query": "ergonomic sleep and home comfort statistics report"
+    },
+    "status": "fallback",
+    "summary": "No results found."
+  },
+  {
+    "timestamp": "2026-12-31T15:37:44.029200+00:00",
+    "stage": "researcher",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_chars": 129
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:44.089687+00:00",
+    "stage": "researcher",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash",
+      "prompt_chars": 129
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:46.831026+00:00",
+    "stage": "researcher",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_chars": 129
+    },
+    "status": "ok",
+    "summary": "15 chars"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:46.895172+00:00",
+    "stage": "writer",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_chars": 3661
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:46.957378+00:00",
+    "stage": "writer",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash",
+      "prompt_chars": 3661
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:51.171683+00:00",
+    "stage": "writer",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_chars": 3661
+    },
+    "status": "ok",
+    "summary": "2779 chars"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:51.223622+00:00",
+    "stage": "reviewer",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash-lite",
+      "prompt_chars": 3004
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:51.271793+00:00",
+    "stage": "reviewer",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-2.5-flash",
+      "prompt_chars": 3004
+    },
+    "status": "retry",
+    "summary": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "timestamp": "2026-12-31T15:37:55.774462+00:00",
+    "stage": "reviewer",
+    "tool": "gemini_generate",
+    "payload": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_chars": 3004
+    },
+    "status": "ok",
+    "summary": "731 chars"
+  }
+]
